@@ -1,0 +1,26 @@
+{
+  "xsappname": "cap-products-${space}",
+  "tenant-mode": "dedicated",
+  "description": "Security profile of called application",
+  "oauth2-configuration": {
+    "redirect-uris": [
+      "https://cap-products.cfapps.us10.hana.ondemand.com/**"
+    ]
+  },
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.User",
+      "description": "Default user scope for CAP service"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "User",
+      "description": "Default user role for CAP application",
+      "scope-references": [
+        "$XSAPPNAME.User"
+      ]
+    }
+  ],
+  "attributes": []
+}

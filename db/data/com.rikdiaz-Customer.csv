@@ -1,0 +1,11 @@
+CustomerID,CompanyName,ContactName,ContactTitle,Address,City,Region,PostalCode,Country,Phone,Fax
+f3c9b6e2-7a4d-4f2e-9e3a-1a2b8f4c6d01,"Ana Trujillo Emparedados y helados","Ana Trujillo",Owner,"Avda. de la Constitución 2222","México D.F.",,05021,Mexico,"(5) 555-4729","(5) 555-3745"
+a1d2e3f4-5b6c-7d8e-9f01-23456789abcd,"Antonio Moreno Taquería","Antonio Moreno",Owner,"Mataderos  2312","México D.F.",,05023,Mexico,"(5) 555-3932",
+b2c3d4e5-f6a7-8b9c-0d1e-23456789abcd,"Centro comercial Moctezuma","Francisco Chang","Marketing Manager","Sierras de Granada 9993","México D.F.",,05022,Mexico,"(5) 555-3392","(5) 555-7293"
+c3d4e5f6-a7b8-9c0d-1e2f-34567890abcd,"Pericles Comidas clásicas","Guillermo Fernández","Sales Representative","Calle Dr. Jorge Cash 321","México D.F.",,05033,Mexico,"(5) 552-3745","(5) 545-3745"
+d4e5f6a7-b8c9-0d1e-2f3a-45678901abcd,"Tortuga Restaurante","Miguel Angel Paolino",Owner,"Avda. Azteca 123","México D.F.",,05033,Mexico,"(5) 555-2933",
+e2f1c3a4-5b6d-4e7f-8a9b-1234567890ab,"Bólido Comidas preparadas","Martín Sommer",Owner,"C/ Araquil, 67","Madrid",,28023,"Spain","(91) 555 22 82","(91) 555 91 99"
+f3a2b1c4-6d7e-8f9a-0b1c-2345678901bc,"FISSA Fabrica Inter. Salchichas S.A.","Diego Roel","Accounting Manager","C/ Moralzarzal, 86","Madrid",,28034,"Spain","(91) 555 94 44","(91) 555 55 93"
+a4b5c6d7-e8f9-0a1b-2c3d-3456789012cd,"Galería del gastrónomo","Eduardo Saavedra","Marketing Manager","Rambla de Cataluña, 23","Barcelona",,08022,"Spain","(93) 203 4560","(93) 203 4561"
+b5c6d7e8-f9a0-1b2c-3d4e-4567890123de,"Godos Cocina Típica","José Pedro Freyre","Sales Manager","C/ Romero, 33","Sevilla",,41101,"Spain","(95) 555 82 82",
+c6d7e8f9-a0b1-2c3d-4e5f-5678901234ef,"Romero y tomillo","Alejandra Camino","Accounting Manager","Gran Vía, 1","Madrid",,28001,"Spain","(91) 745 6200","(91) 745 6210"

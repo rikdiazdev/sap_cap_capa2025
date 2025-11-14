@@ -1,0 +1,60 @@
+###GET Products
+http://localhost:4004/odata/v2/catalog/Products
+
+###GET Product by ID
+http://localhost:4004/odata/v2/catalog/Products(26656569-814c-4068-abbe-9b5d933fed60)
+
+###GET Product by UnitsInStock
+http://localhost:4004/odata/v2/catalog/Products?$filter=UnitsInStock lt 40
+
+
+###GET Product by UnitsInStock and UnitPrice 
+http://localhost:4004/odata/v2/catalog/Products?$filter=UnitsInStock lt 100 and UnitPrice lt 300.00
+
+###GET Expand
+http://localhost:4004/odata/v2/catalog/Products?$expand=Category
+
+###GET Expand Propiedad CategoryName
+http://localhost:4004/odata/v2/catalog/Products?$expand=Category($select=CategoryName)
+
+###POST Product
+POST http://localhost:4004/odata/v2/catalog/Products HTTP/1.1
+Content-Type: application/json
+
+{
+  "ProductName": "Laptop Pro 15",
+  "SupplierID": 101,
+  "QuantityPerUnit": "1 unidad",
+  "UnitPrice": 1299.99,
+  "UnitsInStock": 50,
+  "UnitsOnOrder": 10,
+  "ReorderLevel": 5,
+  "Discontinued": false
+}
+
+###PUT Product
+PUT http://localhost:4004/odata/v2/catalog/Products(00b8741b-3c20-4050-b5cf-d5d2b02a2462) HTTP/1.1
+Content-Type: application/json
+
+{
+  "ProductName": "Laptop Pro 16",
+  "UnitPrice": 1500.99
+}
+
+
+###POST Customer
+POST http://localhost:4004/odata/v2/catalog/Customers HTTP/1.1
+Content-Type: application/json
+
+{
+  "CompanyName": "Ropas de Roberto Pasmina",
+  "ContactName": "Roberto Pasmina",
+  "ContactTitle": "Owner",
+  "Address": "Calle  2312",
+  "City": "México D.F.",
+  "Region": null,
+  "PostalCode": "25523",
+  "Country": "Mexico",
+  "Phone": "(5) 555-3932",
+  "Fax": null
+}
